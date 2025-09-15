@@ -31,6 +31,8 @@ El segundo SRAM debe soldarse en la parte inferior de la PCB.
 
 Asegúrate de cerrar el puente de 1MB en la parte inferior de la PCB.
 
+<img src="/" width="600"/>
+
 Opción de 576K
 Es posible usar solo un SRAM, lo que te dará un total de 576K de RAM. Para ello:
 
